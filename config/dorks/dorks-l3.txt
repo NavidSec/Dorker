@@ -1,0 +1,12 @@
+site:s3.amazonaws.com
+inurl:/index.php/admin
+intitle:"index of" error.log
+intitle:"Kibana" intext:"Welcome to Elastic"
+filetype:env intext:API_KEY
+inurl:"phpmyadmin/index.php"
+inurl:/admin/config.php
+filetype:pdf "Confidential"
+intitle:"Device name" inurl:home.htm
+intitle:"Remote Desktop Web Connection"
+intitle:"Firebase Console - Projects"
+inurl:"/user/login" "Powered by Drupal"

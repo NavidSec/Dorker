@@ -1,0 +1,20 @@
+intitle:"admin login" intext:"username password"
+intitle:"login" inurl:admin
+intitle:"index of" intext:"backup" filetype:sql
+filetype:conf intext:"root" inurl:config
+filetype:log intext:"password"
+intext:"password" filetype:txt site:example.com
+intitle:"index of" "license.txt"
+inurl:view/index.shtml
+filetype:pdf intext:"confidential"
+site:gov filetype:doc confidential
+filetype:xls intext:"ssn"
+inurl:db filetype:sql
+intext:"SQL syntax near" inurl:login
+inurl:search.php?q= intext:"<script>"
+intext:"error" inurl:php?id=
+"Apache/2.0 Server at" intitle:"index of"
+"Microsoft-IIS/6.0 Server at" intitle:"index of"
+intitle:"IP CAMERA Viewer" intext:"setting"
+intitle:"Live View / - AXIS"
+@gmail.com intext:"password"
