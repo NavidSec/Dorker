@@ -12,7 +12,7 @@ Follow these steps to install and run **Dorker**:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/dorker.git
+git clone https://github.com/navidsec/dorker
 cd dorker
 ```
 
